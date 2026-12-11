@@ -3,8 +3,16 @@ layout: default
 title: Links
 ---
 <h1>Links</h1>
+
+<dl class="site-features-list">
+{% for site_feature in site.data.navigation %}
+{% unless site_feature.nav %}
+<dt><a href="{{ site_feature.link }}">{{ site_feature.name }}</a></dt>
+<dd>{{ site_feature.description }}</dd>
+{% endunless %}
+{% endfor %}
+
+<hr>
+
 These links are for services I use that give me credit if you use them to sign up:
 {% include affiliates.html %}
-
-Also check out <a href="bookmarks.html">my bookmarks</a>.
-If you like what you find, you can download that file and import it into your browser.

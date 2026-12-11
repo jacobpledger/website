@@ -2,22 +2,22 @@
   link: /
   nav: true
   description: "The homepage. The legend."
-- name: Blog
-  link: /blog/index.html
-  nav: true
-  description: "Stuff I want to share."
-- name: D&D
-  link: /dungeons-and-dragons.html
+- name: Bookmarks
+  link: /bookmarks.html
   nav: false
-  description: ""
+  description: "A semi-curated bookmarks list. This is a valid bookmarks file that you can download and import into your browser, if you feel so inclined."
+- name: Résumé
+  link: /resume.html
+  nav: true
+  description: "My general work history and experience."
 - name: Contact
   link: /contact.html
   nav: true
-  description: ""
+  description: "How to get in touch with me around the web."
 - name: Links
   link: /links.html
   nav: true
-  description: ""
+  description: "A basic sitemap."
 - name: Calendars
   link: calendars.html
   nav: false
@@ -26,10 +26,6 @@
   link: emoji/index.html
   nav: false
   description: "Custom emoji for use around the internet."
-- name: Notes
-  link: notes.html
-  nav: false
-  description: "Notes I felt worth publishing."
 - name: Games
   link: games.html
   nav: false
@@ -39,9 +35,6 @@
   nav: false
   description: "Cooking recipes I've collected."
 - name: RSS
+  link: feed.xml
   nav: true
   description: "RSS feed for blog entries."
-- name: More
-  link: /more.html
-  nav: true
-  description: ""
