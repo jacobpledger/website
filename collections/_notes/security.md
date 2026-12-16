@@ -15,10 +15,9 @@ You can start simple for this: protect your most important accounts first (email
 5. Use a password manager to help with keeping passwords and MFA codes. I'd suggest Apple Passwords if you have an iPhone, or [Bitwarden](https://bitwarden.com) or [1Password](https://1password.com).
     * If you use a password manager protect it with MFA and a strong password, download recovery codes and put them somewhere safe
 6. Enable MFA on your Apple or Google account for the device you’re using. Set up a Recovery Contact. Print or write down your recovery code, put it somewhere safe.
-7. A bit more technical, make sure your router password is not the default, use a strong password. Make sure your wifi password is strong. 
-
-Here’s another good list to follow, I’m going to be following this for having important account info (insurance info, utilities info) and cash physically on hand 
-https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735
+7. Back up your files. This will help save you if all else fails. Just putting your files in the cloud is not a backup, even if marketing tells you so. Employ the 3-2-1 backup strategy: 3 copies of your data, on 2 separate media, 1 of which is somewhere else. I suggest a combination of Apple's Time Machine and [Backblaze](https://www.backblaze.com) if using a Mac. Important documents, recovery codes, and family photos are the main things you probably want to be thinking about here. You should also regularly test that you can restore your backups, but that's a more involved step.
+8. Keep your devices up-to-date. Having them update automatically is best. Remember to do so for obscure devices like your router. Unfortunately some are more technically involved than others.
+9. A bit more technical, make sure your router password is not the default, use a strong password. Make sure your wifi password is strong. 
 
 
 Some extra notes:
