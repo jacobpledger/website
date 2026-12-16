@@ -7,13 +7,13 @@ category: Note
 
 You can start simple for this: protect your most important accounts first (email, banks) and work from there. If you share passwords from other accounts to those important accounts, fix it.
 
-1. Do NOT re-use passwords, this is a very easy way for people to get into multiple accounts if they get it once (called password stuffing[^1]. AFAIK banks will not cover you if this is what causes a breach in your account. THIS INCLUDES using the same password with a few characters different, still very easy to hack.
+1. Do NOT re-use passwords, this is a very easy way for people to get into multiple accounts if they get it once (called password stuffing[^1]. <em>This includes using the same password with a few characters different</em>, still very easy to hack.
 2. Passwords should be long[^2], you can use 6+ word[^3] pass-phrases and include some numbers and symbols as an extra measure (don’t use easy to guess info like birthdays, old addresses, pets, etc.) If you use a password manager[^5] it can create passwords or pass-phrases for you.
 3. Enable Multi-factor Authentication[^4] (MFA/2FA) on your accounts
     * One time passcode MFA (rotating numbers) is better than email or text MFA
 4. Protect your email account with MFA and a strong password, print or write down recovery codes[^6] and keep somewhere safe. Your email is the most important thing to secure this way, since it’s the gateway to all of your other accounts. (If they get your email, everything else can be gotten to via “forgot password”)
-5. Use a password manager to help with keeping passwords and MFA codes. Apple passwords if you have an IPhone and/or Bitwarden (free) or 1Password (not free) are all good.
-    1. If you use a password manager protect it with MFA and a strong password, download recovery codes and put them somewhere safe
+5. Use a password manager to help with keeping passwords and MFA codes. I'd suggest Apple Passwords if you have an iPhone, or [Bitwarden](https://bitwarden.com) or [1Password](https://1password.com).
+    * If you use a password manager protect it with MFA and a strong password, download recovery codes and put them somewhere safe
 6. Enable MFA on your Apple or Google account for the device you’re using. Set up a Recovery Contact. Print or write down your recovery code, put it somewhere safe.
 7. A bit more technical, make sure your router password is not the default, use a strong password. Make sure your wifi password is strong. 
 
