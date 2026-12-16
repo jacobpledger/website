@@ -8,6 +8,8 @@ collections:
     output: true
   recipes:
     output: true
+  notes:
+    output: true
   games:
     output: true
   positions:
@@ -28,3 +30,7 @@ defaults:
 plugins:
   - jekyll-feed
   - jekyll-paginate
+
+feed:
+  collections:
+    - posts
