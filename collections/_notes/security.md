@@ -38,9 +38,9 @@ Explanatory Notes
 [^3]: Again, longer is better. The specific recommendation of 6+ words comes from [here](https://theworld.com/%7Ereinhold/dicewarefaq.html#howlong). This is part of the [Diceware](https://theworld.com/~reinhold/diceware.html) method of passphrase creation. These are the sort of things you might want to use for your important accounts that you want/need to remember the password for, such as your password manager.
 
 [^4]: The idea in theory is that you log in using 2 “factors” of different kinds, something you know (password) and something you have (a device key of some sort). The idea originally involved a little USB dongle that handled these codes, but it was inconvenient for most people and yet extremely necessary, so now we have apps for that. Some are still reluctant to keep their passwords and 2FA codes together in the same password manager as it violates the concept, but for most people the tradeoff of slightly reduced security is worth it, given the frequency of having to use them.
-    OTP (One-Time Passcodes): 6-digit codes that rotate every 30 seconds
-    OTP > Email > SMS
-        * Ideally do NOT use SMS. It’s better than nothing but if someone really wants in there are ways around it
+    OTP (One-Time Passcodes): 6-digit codes that rotate every 30 seconds  
+    OTP > Email > SMS  
+        * Ideally do NOT use SMS. It’s better than nothing but if someone really wants in there are ways around it  
 
 [^5]: People (correctly) clock password managers as being a single point of failure. The tradeoff is that:
     1. you get unique, complex passwords for every site that you don’t have to memorize,
